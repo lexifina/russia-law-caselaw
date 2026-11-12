@@ -1,0 +1,15 @@
+The texts are decisions of the Constitutional Court and the Supreme Court of the Russian Federation, as published by
+the Official Internet Portal of Legal Information (pravo.gov.ru), system "Законодательство России"
+(ips.pravo.gov.ru, actual.pravo.gov.ru), and by the Supreme Court on vsrf.ru (read through Internet Archive copies,
+web.archive.org, named in each commit's Source-copy trailer).
+
+Court decisions are official documents and are not protected by copyright in Russia: Civil Code of the Russian
+Federation, art. 1259(6) ("Не являются объектами авторских прав ... официальные документы государственных органов
+..., в том числе законы, другие нормативные акты, судебные решения ...").
+
+Changes made by Lexifina: each decision was converted to Markdown, one paragraph per line, with the portal's notes
+left out (Supreme Court documents: the text layer of the published PDF); the decisions were arranged as git commits.
+The wording was not otherwise changed. Neither the portal nor the courts endorse this repository.
+
+Lexifina's own contributions (the arrangement, the commit messages and the tools) are dedicated to the public
+domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
