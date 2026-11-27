@@ -1,0 +1,13 @@
+The texts are rulings of the Constitutional Court of the Russian Federation, as published by the Official Internet
+Portal of Legal Information (pravo.gov.ru), system "Законодательство России" (ips.pravo.gov.ru).
+
+Court decisions are official documents and are not protected by copyright in Russia: Civil Code of the Russian
+Federation, art. 1259(6) ("Не являются объектами авторских прав ... официальные документы государственных органов
+..., в том числе законы, другие нормативные акты, судебные решения ...").
+
+Changes made by Lexifina: each ruling was converted to Markdown, one paragraph per line, with the portal's notes
+left out; the rulings were arranged as git commits. The wording was not otherwise changed. The portal does not
+endorse this repository.
+
+Lexifina's own contributions (the arrangement, the commit messages and the tools) are dedicated to the public
+domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
